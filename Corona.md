@@ -18,7 +18,7 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 # Construção de Ventiladores
 
 * O Reino Unido está colocando especificações para ventiladores online:
-** Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
+  * Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
 
 # Contato:
 dilvanalt@gmail.com ou dilvan@usp.br (prefiro o primeiro email)
