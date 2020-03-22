@@ -7,6 +7,7 @@ Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https
 O que precisamos saber:
 * Qual potência de UV c é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
 * Qual a potência de UV c que as lâmpadas UV c, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UV c?
+* Para desinfetar o chão, qual a potência de UV c necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UV c pode refletir no chão e atingir essas pessoas)?
 
 # Repartição de um respirador para até 4 pessoas
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
