@@ -15,7 +15,7 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 * Qual material eles podem ser feitos?
 * Alguma empresa no Brasil já os manufatura?
 
-[Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como ligar os tubos a um respirador usando Briggs T-tubes.
+[Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como dividir os tubos de um respirador usando Briggs T-tubes.
 
 * Esses Briggs T-tube são facilmente encontrados?
 * Podemos usa-los como modelo?
