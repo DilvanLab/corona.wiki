@@ -13,6 +13,7 @@ O que precisamos saber:
 Mas os conectores não são facilmente encontrados. Podemos construí-los ou monta-los com peças já disponíveis? Precisamos das medidas. O que precisamos saber:
 * Quais as dimensões desses conectores?
 * Qual material eles podem ser feitos?
+* Alguma empresa no Brasil já os manufatura?
 
 # Contato:
 dilvanalt@gmail.com ou dilvan@usp.br (prefiro o primeiro email)
