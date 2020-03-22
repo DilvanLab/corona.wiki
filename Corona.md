@@ -5,7 +5,7 @@ Essas são informações técnicas para engenheiros, médicos e profissionais da
 Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas.
 
 O que precisamos saber:
-* Qual potência de UV c são necessárias para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
+* Qual potência de UV c é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
 * Qual a potência de UV c que as lâmpadas UV c, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UV c?
 
 # Repartição de um respirador para até 4 pessoas
