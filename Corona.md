@@ -15,9 +15,9 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 * Qual material eles podem ser feitos?
 * Alguma empresa no Brasil já os manufatura?
 
-# Construção de Ventiladores
+# Construção de respiradores
 
-* O Reino Unido está colocando especificações para ventiladores online:
+* O Reino Unido está colocando especificações para respiradores online:
   * Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
 
 # Contato:
