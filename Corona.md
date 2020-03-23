@@ -1,8 +1,19 @@
 Essas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
 
+Elas devem ser usadas **apenas** em situações de emergência, quando os métodos recomendados não podem ser usados.
+
 # Desinfecção por Ultra Violeta (UV c)
 
-Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
+PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
+
+Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. Essas máscaras são impressindíveis para a segurança dos profissionais da área de saúde e seus pacientes.
+
+Infelizmente, uma unidade de desinfecção por Ultra Violeta pode não estar disponível para hospitais. É possível se criar unidades de desinfecção usando lampadas UV c, disponíveis para compra no [MercadoLivre](https://lista.mercadolivre.com.br/lampad-uv-germicida#D[A:lampad%20uv%20germicida,L:undefined).
+
+Basicamente, é necessária uma caixa de plástico ou metálica, por exemplo, uma caixa termica com tampa. Todas as partes internas devem ser cobertas com folhas de alumínio. O alumínio reflete a radiação Ultra Violeta espalhando-a pela caixa. Luz ultra violeta mata germes apenas na superfície. Por isso, a máscara deve receber luz dos dois lados.
+
+ 
+O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
 
 O que precisamos saber:
 * Qual potência de UV c é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
