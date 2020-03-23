@@ -9,7 +9,7 @@ PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode cau
 Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. Essas máscaras são impressindíveis para a segurança dos profissionais da área de saúde e seus pacientes.
 
 
-[Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas para serem desinfetadas.
+[Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
 
  
 O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
