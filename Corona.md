@@ -36,4 +36,4 @@ Gostaríamos de escrever um guia, em português, de como adaptar um respirador p
 * [Projeto aberto](https://www.facebook.com/groups/235476464265909/) de respiradores da UFRJ.
 
 # Contato:
-dilvanalt@gmail.com ou dilvan@usp.br (prefiro o primeiro email)
+dilvan@usp.br
