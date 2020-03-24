@@ -21,7 +21,7 @@ Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comerci
 
 ## Calor úmido.
 
-Um recipiente selável de 6 l (19 x 19 x 17 cm) é preenchido com 1 l de água da torneira, colocado em um forno (ex: Thermo Fisher Scientific Inc., Marietta, OH, EUA) e aquecido a 65 ± 5 ° C por 3 h. Isso permite que o líquido atinja a temperatura desejada antes de qualquer descontaminação. Para cada máscara, o recipiente foi removido do forno e uma máscara contaminada por vírus foi colocada no rack. Para cada procedimento de descontaminação, o recipiente foi aberto e a máscara colocada no rack com a superfície convexa apontada para a camada de água. O recipiente foi então selado e devolvido ao forno para o tratamento de 20 minutos.
+Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro de água da torneira, colocado em um forno (ex: Thermo Fisher Scientific Inc., Marietta, OH, EUA) e aquecido a 65 ± 5 ° C por 3 h. Isso permite que o líquido atinja a temperatura desejada antes de qualquer descontaminação. Para cada máscara, o recipiente foi removido do forno e uma máscara contaminada por vírus foi colocada no rack. Para cada procedimento de descontaminação, o recipiente foi aberto e a máscara colocada no rack com a superfície convexa apontada para a camada de água. O recipiente foi então selado e devolvido ao forno para o tratamento de 20 minutos.
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
