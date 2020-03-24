@@ -27,24 +27,21 @@ Um recipiente selável de 6 l (19 x 19 x 17 cm) é preenchido com 1 l de água d
 
 ## Desinfecção por Ultra Violeta (UVC)
 
-No artigo os procedimentos experimentais são:
 
-_A 126- (L) × 15.2- (W) × 10.8-cm (H), dual-bulb, 15-W UV-C (254-nm wavelength) lamp (Ultraviolet Products, Upland, CA, USA) was placed in a Labgard class II, type A2, laminar flow cabinet (NuAire, Inc., Plymouth, MN, USA) set to a height 25 cm above the cabinet's working surface. Measured by a UVX digital radiometer (UVP Inc., Upland, CA, USA), the lamp's UV-C wavelength irradiance ranged between 1.6 mW cm−2 and 2.2 mW cm−2. Virus-laden respirators were placed inside the cabinet, directly under the ultraviolet lamp with the convex panel facing the treatment, and exposed for a total of 15 min at a UV-C wavelength dose of 18 kJ m−2._
-
-[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você pode transformar esse texto para um procedimento de esterilização? [Entre em contato](dilvan@usp.br)] 
 
 ## Esterilizador UVC improvisado
-
 
 Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
 
 [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
 
-**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) (ela produz esterlizadores UV). 
- 
-O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
+[Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
 
+**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
+ 
 **[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
+
+Lembrem que, devido a natureza improvisada desse esterilizador, não é possível estabelecer com segurança o valor da radiação UVC atingindo as máscaras. Por isso, os valores de tempo de exposição são todos aproximados.
 
 O que precisamos saber:
 * Qual potência de UVC é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
