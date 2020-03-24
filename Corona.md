@@ -63,7 +63,9 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 
 Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo de [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009).
 
-[[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)]
+[**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
+
+Guia para médicos: [**[Gerenciando pacientes compartilhando ventiladores](https://docs.google.com/document/d/1HjTYcERv6EMiCytPlDp-Mt7uL7f1h9cf8z5xJUVAgvg/edit?usp=sharing)**]
 
 Gostaríamos de escrever um guia, em português, de como adaptar um respirador para 4 pessoas. Algo que uma equipe de médicos cuidando destes pacientes pudessem fazer. Caso essas partes, que foram usadas para fazer o split, não sejam fáceis de encontrar num hospital, criaríamos um kit para distribuição e/ou cópia.
 
