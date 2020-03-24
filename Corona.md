@@ -10,12 +10,12 @@ Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tra
 
 Várias técnicas de descontaminação de máscaras N95 já foram testadas, incluindo autoclave, vapor gerado por calor ou microondas, luz Ultra Violeta, óxido de etileno, bleach, etc. (6–11). Todas essas técnicas têm vantagens e desvantagens. Calor e vapor podem derreter oe degradar as máscaras e requerem secagem da máscara depois do tratamento (10,12). Desinfetantes químicos requerem enxague e secagem, e podem deixar um odor desagradável ou resíduos que irritam a pele (12). Sistemas gasosos usando óxido de etileno ou peróxido de hidrogênio vaporizado requerem equipamentos especializados e controles de ventilação (11). Radiação Ultra Violeta degrada polímeros.
 
-Máscaras N95 não podem ser desinfetadas com alcools, como isopropano, porque alcools removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
+Máscaras N95 não podem ser desinfetadas com álcoois, como isopropano, porque álcoois removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
 
 
 ## Vapor gerado por microondas.
 
-Neste método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microndas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
+Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microndas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
