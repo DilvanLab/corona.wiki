@@ -12,8 +12,7 @@ Várias técnicas de descontaminação de máscaras N95 já foram testadas, incl
 
 Máscaras N95 não podem ser desinfetadas com alcools, como isopropano, porque alcools removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
 
- #
-Desinfecção por Ultra Violeta (UV c)
+ # Desinfecção por Ultra Violeta (UV c)
 
 PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
 
