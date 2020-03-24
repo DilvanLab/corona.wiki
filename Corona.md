@@ -33,24 +33,23 @@ _A 126- (L) × 15.2- (W) × 10.8-cm (H), dual-bulb, 15-W UV-C (254-nm wavelength
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você pode transformar esse texto para um procedimento de esterilização? [Entre em contato](dilvan@usp.br)] 
 
-## Esterilizador improvisado
+## Esterilizador UVC improvisado
 
-PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
 
-Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. Essas máscaras são impressindíveis para a segurança dos profissionais da área de saúde e seus pacientes.
-
+Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
 
 [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
 
+**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) (ela produz esterlizadores UV). 
  
 O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
 
 **[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
 
 O que precisamos saber:
-* Qual potência de UV c é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
-* Qual a potência de UV c que as lâmpadas UV c, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UV c?
-* Para desinfetar o chão, qual a potência de UV c necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UV c pode refletir no chão e atingir essas pessoas)?
+* Qual potência de UVC é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
+* Qual a potência de UVC que as lâmpadas UVC, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UVC?
+* Para desinfetar o chão, qual a potência de UVC necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UVC pode refletir no chão e atingir essas pessoas)?
 
 # Repartição de um respirador para até 4 pessoas
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
