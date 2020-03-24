@@ -1,6 +1,6 @@
 Essas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
 
-Elas devem ser usadas **apenas** em situações de emergência, quando os métodos recomendados não podem ser usados.
+Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
 
 # Reciclando Máscaras N95 N100
 
