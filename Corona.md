@@ -4,7 +4,7 @@ Elas devem ser usadas **apenas** em situações de emergência, quando os métod
 
 # Reciclando Máscaras N95 N100
 
-Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 3](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 4](https://academic.oup.com/annweh/article/53/8/815/154763)
+Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
 
 Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratorias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
 
@@ -12,7 +12,20 @@ Várias técnicas de descontaminação de máscaras N95 já foram testadas, incl
 
 Máscaras N95 não podem ser desinfetadas com alcools, como isopropano, porque alcools removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
 
- ## Desinfecção por Ultra Violeta (UV c)
+
+## Vapor gerado por microondas.
+
+Neste método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microndas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+## Calor úmido.
+
+Um recipiente selável de 6 l (19 x 19 x 17 cm) é preenchido com 1 l de água da torneira, colocado em um forno (ex: Thermo Fisher Scientific Inc., Marietta, OH, EUA) e aquecido a 65 ± 5 ° C por 3 h. Isso permite que o líquido atinja a temperatura desejada antes de qualquer descontaminação. Para cada máscara, o recipiente foi removido do forno e uma máscara contaminada por vírus foi colocada no rack. Para cada procedimento de descontaminação, o recipiente foi aberto e a máscara colocada no rack com a superfície convexa apontada para a camada de água. O recipiente foi então selado e devolvido ao forno para o tratamento de 20 minutos.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+## Desinfecção por Ultra Violeta (UV c)
 
 PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
 
