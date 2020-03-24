@@ -37,6 +37,8 @@ Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https
  
 O [Instituto de Física de São Carlos](https://www2.ifsc.usp.br/portal-ifsc/equipamentos-desenvolvidos-no-ifsc-usp-descontaminam-superficies/) produz equipamentos de descontaminação de superfícies.
 
+[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)
+
 O que precisamos saber:
 * Qual potência de UV c é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
 * Qual a potência de UV c que as lâmpadas UV c, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UV c?
