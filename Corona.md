@@ -4,7 +4,7 @@ Elas devem ser usadas **apenas** em situações de emergência, quando os métod
 
 # Reciclando Máscaras N95 N100
 
-Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://www.ncbi.nlm.nih.gov/pubmed/25806411) e [Artigo 3](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 4](https://academic.oup.com/annweh/article/53/8/815/154763)
+Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 3](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 4](https://academic.oup.com/annweh/article/53/8/815/154763)
 
 Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratorias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
 
