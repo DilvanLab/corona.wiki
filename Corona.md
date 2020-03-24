@@ -2,7 +2,18 @@ Essas são informações técnicas para engenheiros, médicos e profissionais da
 
 Elas devem ser usadas **apenas** em situações de emergência, quando os métodos recomendados não podem ser usados.
 
-# Desinfecção por Ultra Violeta (UV c)
+# Reciclando Máscaras N95 N100
+
+Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://www.ncbi.nlm.nih.gov/pubmed/25806411) e [Artigo 3](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 4]{https://academic.oup.com/annweh/article/53/8/815/154763)
+
+Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratorias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
+
+Várias técnicas de descontaminação de máscaras N95 já foram testadas, incluindo autoclave, vapor gerado por calor ou microondas, luz Ultra Violeta, óxido de etileno, bleach, etc. (6–11). Todas essas técnicas têm vantagens e desvantagens. Calor e vapor podem derreter oe degradar as máscaras e requerem secagem da máscara depois do tratamento (10,12). Desinfetantes químicos requerem enxague e secagem, e podem deixar um odor desagradável ou resíduos que irritam a pele (12). Sistemas gasosos usando óxido de etileno ou peróxido de hidrogênio vaporizado requerem equipamentos especializados e controles de ventilação (11). Radiação Ultra Violeta degrada polímeros.
+
+Máscaras N95 não podem ser desinfetadas com alcools, como isopropano, porque alcools removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
+
+ #
+Desinfecção por Ultra Violeta (UV c)
 
 PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
 
