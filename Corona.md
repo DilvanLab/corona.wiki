@@ -59,6 +59,8 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 
 * Esses adaptadores (single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors ) são fáceis de encontrar num hospital? 
 
+Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo.
+
 Gostaríamos de escrever um guia, em português, de como adaptar um respirador para 4 pessoas. Algo que uma equipe de médicos cuidando destes pacientes pudessem fazer. Caso essas partes, que foram usadas para fazer o split, não sejam fáceis de encontrar num hospital, criaríamos um kit para distribuição e/ou cópia.
 
 # Construção de respiradores
