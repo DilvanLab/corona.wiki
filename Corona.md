@@ -27,10 +27,6 @@ Um recipiente selável de 6 l (19 x 19 x 17 cm) é preenchido com 1 l de água d
 
 ## Desinfecção por Ultra Violeta (UVC)
 
-
-
-## Esterilizador UVC improvisado
-
 Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
 
 [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
