@@ -55,11 +55,11 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 * Podemos usa-los como modelo?
 * Eles serviriam para qualquer respirador?
 
-[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: A four-limb ventilator circuit was created using components employed in routine patient care at SUNY Downstate Medical Center. This circuit was similar to that described by [Neyman and Irvin9](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) but the configuration differed slightly as pictured (Figure 1). The circuit is composed of four standard unheated ventilator circuits with four microbial filters on each expiratory limb. The inspiratory and expiratory flow was split using a single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors (Hudson Respiratory Care Inc., Temecula, CA).
+[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: A four-limb ventilator circuit was created using components employed in routine patient care at SUNY Downstate Medical Center. This circuit was similar to that described by [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) but the configuration differed slightly as pictured (Figure 1). The circuit is composed of four standard unheated ventilator circuits with four microbial filters on each expiratory limb. The inspiratory and expiratory flow was split using a single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors (Hudson Respiratory Care Inc., Temecula, CA).
 
 * Esses adaptadores (single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors ) são fáceis de encontrar num hospital? 
 
-Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo.
+Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo de [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009).
 
 Gostaríamos de escrever um guia, em português, de como adaptar um respirador para 4 pessoas. Algo que uma equipe de médicos cuidando destes pacientes pudessem fazer. Caso essas partes, que foram usadas para fazer o split, não sejam fáceis de encontrar num hospital, criaríamos um kit para distribuição e/ou cópia.
 
