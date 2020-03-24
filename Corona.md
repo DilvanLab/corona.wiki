@@ -25,7 +25,15 @@ Um recipiente selável de 6 l (19 x 19 x 17 cm) é preenchido com 1 l de água d
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
-## Desinfecção por Ultra Violeta (UV c)
+## Desinfecção por Ultra Violeta (UVC)
+
+No artigo os procedimentos experimentais são:
+
+_A 126- (L) × 15.2- (W) × 10.8-cm (H), dual-bulb, 15-W UV-C (254-nm wavelength) lamp (Ultraviolet Products, Upland, CA, USA) was placed in a Labgard class II, type A2, laminar flow cabinet (NuAire, Inc., Plymouth, MN, USA) set to a height 25 cm above the cabinet's working surface. Measured by a UVX digital radiometer (UVP Inc., Upland, CA, USA), the lamp's UV-C wavelength irradiance ranged between 1.6 mW cm−2 and 2.2 mW cm−2. Virus-laden respirators were placed inside the cabinet, directly under the ultraviolet lamp with the convex panel facing the treatment, and exposed for a total of 15 min at a UV-C wavelength dose of 18 kJ m−2._
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você pode transformar esse texto para um procedimento de esterilização? [Entre em contato](dilvan@usp.br)] 
+
+## Esterilizador improvisado
 
 PERIGO: UV c é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele.
 
