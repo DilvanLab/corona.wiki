@@ -45,11 +45,27 @@ O que precisamos saber:
 * Para desinfetar o chão, qual a potência de UVC necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UVC pode refletir no chão e atingir essas pessoas)?
 
 # Repartição de um respirador para até 4 pessoas
+
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
-Mas os conectores não são facilmente encontrados. Podemos construí-los ou monta-los com peças já disponíveis? Precisamos das medidas. O que precisamos saber:
+
+Uma equipe do HC-UNICAMP criou este outro vídeo mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) 
+
+Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses connectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
+
+## Tubos e conexões necessários
+
+Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE). Mas essas peças já estão em falta na Santa Casa.
+
+Por isso, qeremos reunir num guia com especificações e instruções para a manufatura ou criação usando 3D desses conectores.
+
+ Podemos construí-los ou monta-los com peças já disponíveis? Precisamos das medidas. O que precisamos saber:
 * Quais as dimensões desses conectores?
 * Qual material eles podem ser feitos?
 * Alguma empresa no Brasil já os manufatura?
+
+[**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
+
+## Administração dos pacientes
 
 [Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como dividir os tubos de um respirador usando Briggs T-tubes.
 
@@ -63,13 +79,13 @@ Mas os conectores não são facilmente encontrados. Podemos construí-los ou mon
 
 Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo de [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009).
 
-[**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
 
 Guia para médicos: [**[Gerenciando pacientes compartilhando ventiladores](https://docs.google.com/document/d/1HjTYcERv6EMiCytPlDp-Mt7uL7f1h9cf8z5xJUVAgvg/edit?usp=sharing)**]
 
-Gostaríamos de escrever um guia, em português, de como adaptar um respirador para 4 pessoas. Algo que uma equipe de médicos cuidando destes pacientes pudessem fazer. Caso essas partes, que foram usadas para fazer o split, não sejam fáceis de encontrar num hospital, criaríamos um kit para distribuição e/ou cópia.
 
 # Construção de respiradores
+
+Alguns links para quem está interessaso na construção dos ventiladores:
 
 * O Reino Unido está colocando especificações para respiradores online:
   * Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
