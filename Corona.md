@@ -49,7 +49,7 @@ O que precisamos saber:
 
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
 
-Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) 
+Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009).
 
 Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses connectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
 
@@ -74,7 +74,7 @@ Por isso, qeremos reunir num guia com especificações e instruções para a man
 * Podemos usa-los como modelo?
 * Eles serviriam para qualquer respirador?
 
-[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: A four-limb ventilator circuit was created using components employed in routine patient care at SUNY Downstate Medical Center. This circuit was similar to that described by [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) but the configuration differed slightly as pictured (Figure 1). The circuit is composed of four standard unheated ventilator circuits with four microbial filters on each expiratory limb. The inspiratory and expiratory flow was split using a single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors (Hudson Respiratory Care Inc., Temecula, CA).
+[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: A four-limb ventilator circuit was created using components employed in routine patient care at SUNY Downstate Medical Center. This circuit was similar to that described by [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009) but the configuration differed slightly as pictured (Figure 1). The circuit is composed of four standard unheated ventilator circuits with four microbial filters on each expiratory limb. The inspiratory and expiratory flow was split using a single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors (Hudson Respiratory Care Inc., Temecula, CA).
 
 * Esses adaptadores (single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors ) são fáceis de encontrar num hospital? 
 
