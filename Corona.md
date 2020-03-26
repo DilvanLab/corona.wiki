@@ -12,6 +12,7 @@ Várias técnicas de descontaminação de máscaras N95 já foram testadas, incl
 
 Máscaras N95 não podem ser desinfetadas com álcoois, como isopropano, porque álcoois removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
 
+Abaixo, listamos métodos de esterilização usados no [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Todos 3 métodos são efetivos. Quando os máscaras foram examinadas, após a descontaminação, por cultura viral, todos os três métodos de descontaminação foram eficazes, reduzindo a carga viral em >4 log mediana da dose infecciosa da cultura de tecidos.
 
 ## Vapor gerado por microondas.
 
@@ -27,7 +28,14 @@ Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro d
 
 ## Desinfecção por Ultra Violeta (UVC)
 
-Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
+No artigo, foi usado:
+
+
+Uma lâmpada de 126cm (L) × 15,2cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
 
 [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
 
