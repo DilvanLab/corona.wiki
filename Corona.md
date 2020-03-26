@@ -49,7 +49,7 @@ O que precisamos saber:
 
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
 
-Uma equipe do HC-UNICAMP criou este outro vídeo mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) 
+Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009) 
 
 Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses connectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
 
