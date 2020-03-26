@@ -34,8 +34,7 @@ Em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https
 [Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
 
 **PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
- 
-**[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
+
 
 Lembrem que, devido a natureza improvisada desse esterilizador, não é possível estabelecer com segurança o valor da radiação UVC atingindo as máscaras. Por isso, os valores de tempo de exposição são todos aproximados.
 
@@ -43,6 +42,8 @@ O que precisamos saber:
 * Qual potência de UVC é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
 * Qual a potência de UVC que as lâmpadas UVC, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UVC?
 * Para desinfetar o chão, qual a potência de UVC necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UVC pode refletir no chão e atingir essas pessoas)?
+
+**[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
 
 # Repartição de um respirador para até 4 pessoas
 
