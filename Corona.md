@@ -12,7 +12,7 @@ Várias técnicas de descontaminação de máscaras N95 já foram testadas, incl
 
 Máscaras N95 não podem ser desinfetadas com álcoois, como isopropano, porque álcoois removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
 
-Abaixo, listamos métodos de esterilização usados no [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Todos 3 métodos são efetivos. Quando os máscaras foram examinadas, após a descontaminação, por cultura viral, todos os três métodos de descontaminação foram eficazes, reduzindo a carga viral em >4 log mediana da dose infecciosa da cultura de tecidos.
+Abaixo, listamos métodos de esterilização usados no [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Todos 3 métodos são efetivos. Quando os máscaras foram examinadas por cultura viral (após a descontaminação), todos os três métodos de descontaminação foram eficazes, reduzindo a carga viral em >4 log mediana da dose infecciosa da cultura de tecidos.
 
 ## Vapor gerado por microondas.
 
@@ -35,9 +35,7 @@ Uma lâmpada de 126cm (L) × 15,2cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
-Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. 
-
-[Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
+Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
 
 [Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
 
