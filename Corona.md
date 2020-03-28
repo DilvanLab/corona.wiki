@@ -74,9 +74,9 @@ Por isso, qeremos reunir num guia com especificações e instruções para a man
 
 ## Adaptador VESper
 
-Ao invés de tubos, é possível usar o [VESper™](https://www.prismahealth.org/vesper/). Ele é um dispositivo de expansão de respirador exclusivo que permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
+Ao invés de tubos, é possível usar o [VESper™](https://www.prismahealth.org/vesper/). Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar. Ele é mais simples de usar e permite o encaixe de um filtro para prevenir contaminação de um paciente para outro. Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
 
-Produzido usando a tecnologia de impressão 3D, o dispositivo é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
+[Este vídeo](https://vimeo.com/400940222/f8236e0250), mostra a instalação do dispositivo. Produzido usando a tecnologia de impressão 3D, ele é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
 
 O dispositivo:
 * foi projetado para funcionar com conexões respiratórias padrão ISO;
