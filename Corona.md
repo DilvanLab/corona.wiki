@@ -72,6 +72,21 @@ Por isso, qeremos reunir num guia com especificações e instruções para a man
 
 [**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
 
+## Adaptador VESper
+
+O [VESper™](https://www.prismahealth.org/vesper/) é um dispositivo de expansão de respirador exclusivo que permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
+
+Produzido usando a tecnologia de impressão 3D, o dispositivo é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
+
+O dispositivo:
+* foi projetado para funcionar com conexões respiratórias padrão ISO;
+* pode ser facilmente produzido;
+* permite a filtragem adequada de bactérias e vírus no tubo do ventilador;
+* é forte e resistente a impactos; e
+* não afeta o atendimento de outros pacientes conectados à mesma máquina.
+
+Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fonte gratuito e as especificações de impressão do dispositivo.
+
 ## Administração dos pacientes
 
 [Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como dividir os tubos de um respirador usando Briggs T-tubes.
