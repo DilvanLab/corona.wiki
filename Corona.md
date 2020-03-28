@@ -89,6 +89,11 @@ Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem
 
 Guia para médicos: [**[Gerenciando pacientes compartilhando ventiladores](https://docs.google.com/document/d/1HjTYcERv6EMiCytPlDp-Mt7uL7f1h9cf8z5xJUVAgvg/edit?usp=sharing)**]
 
+# Protetor Facial para médicos
+
+Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
+
+**[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
 # Construção de respiradores
 
