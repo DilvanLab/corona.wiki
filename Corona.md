@@ -1,15 +1,22 @@
 
-= Máscaras
-= Notificação do vírus
-= Respirador
-
 
 
 Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
 
 Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
 
-# Reciclando Máscaras N95 N100
+
+Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
+
+## Máscaras
+## Respirador
+## Notificação do vírus
+## Triagem de pacientes
+
+Mais detalhes sobre cada um deles a seguir
+
+# MÁSCARAS
+## Reciclando Máscaras N95 N100
 
 Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
 
@@ -37,7 +44,6 @@ Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro d
 
 No artigo, foi usado:
 
-
 Uma lâmpada de 126cm (L) × 15,2cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
@@ -58,7 +64,18 @@ O que precisamos saber:
 
 **[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
 
-# Repartição de um respirador para até 4 pessoas
+## Demanda da Vigilância epidemológica de São Carlos
+Existe algum docente da USP ou UFSCAR que consegue fazer testes de penetração de bactérias/vírus, que é importante para máscara cirúrgica?
+ 
+Alguns docentes das UFSCar já estão realizando os testes de penetração de partículas, resistência a respiração e concentração de CO2. Ver com o representante da ciesp também se conseguimos alguém para certificar essas máscaras
+Dilvan recomendou esse artigo:
+https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518
+Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
+
+
+# RESPIRADORES
+
+## Repartição de um respirador para até 4 pessoas
 
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
 
@@ -112,13 +129,13 @@ Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem
 
 Guia para médicos: [**[Gerenciando pacientes compartilhando ventiladores](https://docs.google.com/document/d/1HjTYcERv6EMiCytPlDp-Mt7uL7f1h9cf8z5xJUVAgvg/edit?usp=sharing)**]
 
-# Protetor Facial para médicos
+## Protetor Facial para médicos
 
 Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
 
 **[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
-# Construção de respiradores
+## Construção de respiradores
 
 Alguns links para quem está interessaso na construção dos ventiladores:
 
@@ -127,7 +144,9 @@ Alguns links para quem está interessaso na construção dos ventiladores:
 
 * [Projeto aberto](https://www.facebook.com/groups/235476464265909/) de respiradores da UFRJ.
 
-# Sistema de Informação  para gestão integrada de leitos hospitalares e respiradores
+# SISTEMAS DE GESTÃO
+
+## Sistema de Informação  para gestão integrada de leitos hospitalares e respiradores
 
 Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e particulares), que geralmente não são integrados. Com isso, os municípios não tem previsão de como gerenciar todos os leitos novos que estão sendo disponibilizados em hospitais de campanha, bem como os respiradores necessários  aos pacientes mais  graves de COVID-19. Esses leitos e respiradores precisarão ser alocados com urgência aos pacientes que chegam aos hospitais e pronto-socorros.  A pesquisa  visa estabelecer um sistema-de-sistemas de informação, o qual realiza a integração de dados vindos de diversos  sistemas existentes para formar um sistema emergencial que facilite  a  alocação de leitos e respiradores para pacientes com COVID-19. A localização dos leitos também deve ser considerada, pois o sistema pode ser implantado em cidades grandes, em que a distância aos recursos é um problema. Exemplos de funcionalidades resultantes são:  
 1. médicos recebem um paciente com complicações e o sistema indica um leito onde interna-lo (seja UTI ou não);
@@ -137,9 +156,26 @@ Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e par
 5. autoridades podem saber se o número de leitos deve ser aumentado, ou se pacientes podem ser transferidos  para cidades vizinhas com maior capacidade; 
 6. enfermeiros/médicos podem ter auxílio para triagem de pacientes que podem compartilhar respiradores; entre outras.
 
-Contato: Rosana Braga rtvb@icmc.usp.br
+## Sub-notificação de casos de dengue
+Notificações de dengue e chikungunya caíram drasticamente em São Carlos. Pelo mapa construído a partir de dados georeferenciados coletados pela prefeitura, muitos casos de notificação de síndrome gripal vem de regiões onde já há casos de dengue confirmados. Não há no momento como fazer exame de Covid-19 (falta de testes), mas há como fazer exame de sangue para detectar Dengue. Com isso, pode-se tratar os pacientes com dengue ao invés de deixá-los em isolamento domiciliar com suspeita apenas de Covid-19.
+
+## Orientação aos pacientes sobre a doença
+
+Possível solução: sistema web ou aplicativo em que o usuário interage para dizer quais são seus sintomas e por  meio  de IA é guiado a um diagnóstico preliminar e encaminhamento  sobre que ações tomar (exemplos: isolamento social, quarentena, agendar um profissional assistencial, agendar um médico ou procurar imediatamente o pronto-socorro).  
+
+Observações: Existem sistemas similares proprietários. Existem aplicativos open-source similares como  o Karen.
+
+## Encaminhamento com profissional assistencial
+
+Possível solução: sistema  web ou aplicativo em que é feita a triagem do usuário e sugerido o encaminhamento ao  profissional assistencial para procedimentos iniciais. O sistema pode sugerir os protocolos mais apropriados  de acordo com o quadro  do paciente.
+
+## Agendamento  com médico
+
+Possível solução: sistema web ou aplicativo que, diante de um paciente com suspeita da doença, agenda o médico com antecedência para evitar espera e atender os casos mais urgentes  primeiro  
+
 
 # Contatos:
 
 Dilvan Moreira dilvan@usp.br
 Alexandre Delbem acbd@icmc.usp.br
+Rosana rtvb@icmc.usp.br
