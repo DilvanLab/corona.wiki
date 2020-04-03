@@ -1,3 +1,10 @@
+
+= Máscaras
+= Notificação do vírus
+= Respirador
+
+
+
 Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
 
 Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
