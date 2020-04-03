@@ -9,9 +9,8 @@ Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usad
 Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
 
 ## Máscaras
-## Respirador
-## Notificação do vírus
-## Triagem de pacientes
+## Respiradores
+## Sistemas de Gestão
 
 Mais detalhes sobre cada um deles a seguir
 
