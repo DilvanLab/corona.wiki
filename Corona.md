@@ -1,4 +1,4 @@
-Essas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
+Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
 
 Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
 
@@ -93,9 +93,10 @@ Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) 
 
 * Esses Briggs T-tube são facilmente encontrados?
 * Podemos usa-los como modelo?
-* Eles serviriam para qualquer respirador?
 
-[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: A four-limb ventilator circuit was created using components employed in routine patient care at SUNY Downstate Medical Center. This circuit was similar to that described by [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009) but the configuration differed slightly as pictured (Figure 1). The circuit is composed of four standard unheated ventilator circuits with four microbial filters on each expiratory limb. The inspiratory and expiratory flow was split using a single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors (Hudson Respiratory Care Inc., Temecula, CA).
+[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: 
+
+Um circuito de ventilador de quatro membros foi criado usando componentes empregados em tratamento rotineiro de pacientes no SUNY Downstate Medical Center. Esse circuito foi semelhante ao descrito por [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009), mas a configuração diferiu um pouco conforme a figura (Figura 1). O circuito é composto por quatro circuitos padrão de ventiladores sem aquecimento com quatro filtros microbianos em cada membro expiratório. O fluxo inspiratório e expiratório foi dividido usando um único adaptador de aerossol 'T' e 2 adaptadores macho/fêmea 'T' (Hudson Respiratory Care Inc., Temecula, CA).
 
 * Esses adaptadores (single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors ) são fáceis de encontrar num hospital? 
 
@@ -121,9 +122,16 @@ Alguns links para quem está interessaso na construção dos ventiladores:
 
 # Sistema de Informação  para gestão integrada de leitos hospitalares e respiradores
 
-Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e particulares), que geralmente não são integrados. Com isso, os municípios não tem previsão de como gerenciar todos os leitos novos que estão sendo disponibilizados em hospitais de campanha, bem como os respiradores necessários  aos pacientes mais  graves de COVID-19. Esses leitos e respiradores precisarão ser alocados com urgência aos pacientes que chegam aos hospitais e pronto-socorros.  A pesquisa  visa estabelecer um sistema-de-sistemas de informação, o qual realiza a integração de dados vindos de diversos  sistemas existentes para formar um sistema emergencial que facilite  a  alocação de leitos e respiradores para pacientes com COVID-19. A localização dos leitos também deve ser considerada, pois o sistema pode ser implantado em cidades grandes, em que a distância aos recursos é um problema. Exemplos de funcionalidades resultantes são:  1) médicos recebem um paciente com complicações e o sistema indica um leito onde interna-lo (seja UTI ou não); 2) os médicos/funcionários do hospital podem ter acesso aos dados do histórico de doenças para indicar o melhor tratamento; 3) o  sistema pode informar para qual laboratório deve ser enviada a amostra para teste do covid; 4) O serviço de  epidemiologia e autoridades podem saber quantas  pessoas estão  internadas no momento, quantas passaram pelo teste, quantos testes estão aguardando resultados, quantos pacientes estão imunizados, quantos dias cada paciente está ficando  internado, quantos  foram a óbito, etc.; 5) autoridades podem saber se o número de leitos deve ser aumentado, ou se pacientes podem ser transferidos  para cidades vizinhas com maior capacidade; 6) enfermeiros/médicos podem ter auxílio  para triagem de pacientes que podem compartilhar respiradores; entre outras.
+Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e particulares), que geralmente não são integrados. Com isso, os municípios não tem previsão de como gerenciar todos os leitos novos que estão sendo disponibilizados em hospitais de campanha, bem como os respiradores necessários  aos pacientes mais  graves de COVID-19. Esses leitos e respiradores precisarão ser alocados com urgência aos pacientes que chegam aos hospitais e pronto-socorros.  A pesquisa  visa estabelecer um sistema-de-sistemas de informação, o qual realiza a integração de dados vindos de diversos  sistemas existentes para formar um sistema emergencial que facilite  a  alocação de leitos e respiradores para pacientes com COVID-19. A localização dos leitos também deve ser considerada, pois o sistema pode ser implantado em cidades grandes, em que a distância aos recursos é um problema. Exemplos de funcionalidades resultantes são:  
+1. médicos recebem um paciente com complicações e o sistema indica um leito onde interna-lo (seja UTI ou não); 2. os médicos/funcionários do hospital podem ter acesso aos dados do histórico de doenças para indicar o melhor tratamento; 
+3. o  sistema pode informar para qual laboratório deve ser enviada a amostra para teste do covid; 
+4. O serviço de  epidemiologia e autoridades podem saber quantas  pessoas estão  internadas no momento, quantas passaram pelo teste, quantos testes estão aguardando resultados, quantos pacientes estão imunizados, quantos dias cada paciente está ficando  internado, quantos  foram a óbito, etc.; 
+5. autoridades podem saber se o número de leitos deve ser aumentado, ou se pacientes podem ser transferidos  para cidades vizinhas com maior capacidade; 
+6. enfermeiros/médicos podem ter auxílio para triagem de pacientes que podem compartilhar respiradores; entre outras.
 
 Contato: Rosana Braga rtvb@icmc.usp.br
 
-# Contato:
-dilvan@usp.br
+# Contatos:
+
+Dilvan Moreira dilvan@usp.br
+Alexandre Delbem acbd@icmc.usp.br
