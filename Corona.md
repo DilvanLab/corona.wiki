@@ -172,6 +172,11 @@ Possível solução: sistema  web ou aplicativo em que é feita a triagem do usu
 
 Possível solução: sistema web ou aplicativo que, diante de um paciente com suspeita da doença, agenda o médico com antecedência para evitar espera e atender os casos mais urgentes  primeiro  
 
+## Identificação e Divulgação de Fake News
+Muitas notícias falsas sobre Covid-19 tem sido propagadas nas redes sociais. A população acaba contribuindo nessa propagação por não conseguir distinguir entre verdade e mentira. 
+
+Possível solução: ter um meio de divulgação de fake news, de maneira organizada e de fácil  consulta pela população. Conscientizar as pessoas a não propagar nenhuma notícia antes de ter certeza da fonte.
+
 
 # Contatos:
 
