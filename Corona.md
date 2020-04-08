@@ -168,7 +168,7 @@ Observações: Existem sistemas similares proprietários. Existem aplicativos op
 
 Possível solução: sistema  web ou aplicativo em que é feita a triagem do usuário e sugerido o encaminhamento ao  profissional assistencial para procedimentos iniciais. O sistema pode sugerir os protocolos mais apropriados  de acordo com o quadro  do paciente.
 
-## Agendamento  com médico
+## Agendamento com médico
 
 Possível solução: sistema web ou aplicativo que, diante de um paciente com suspeita da doença, agenda o médico com antecedência para evitar espera e atender os casos mais urgentes  primeiro  
 
@@ -176,6 +176,12 @@ Possível solução: sistema web ou aplicativo que, diante de um paciente com su
 Muitas notícias falsas sobre Covid-19 tem sido propagadas nas redes sociais. A população acaba contribuindo nessa propagação por não conseguir distinguir entre verdade e mentira. 
 
 Possível solução: ter um meio de divulgação de fake news, de maneira organizada e de fácil  consulta pela população. Conscientizar as pessoas a não propagar nenhuma notícia antes de ter certeza da fonte.
+
+## Apoio a decisão de ocupação de leitos em UTI
+
+Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivencia de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
+
+**[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
 
 # Doações para Santa Casa - São Carlos
 
