@@ -177,9 +177,16 @@ Muitas notícias falsas sobre Covid-19 tem sido propagadas nas redes sociais. A 
 
 Possível solução: ter um meio de divulgação de fake news, de maneira organizada e de fácil  consulta pela população. Conscientizar as pessoas a não propagar nenhuma notícia antes de ter certeza da fonte.
 
+# Doações para Santa Casa - São Carlos
+
+## [#TodosPorSãoCarlos](https://www.vakinha.com.br/vaquinha/todosporsaocarlos-ajude-a-santa-casa)
+
+## [Doação direta](https://www.santacasasaocarlos.com.br/Doacao)
 
 # Contatos:
 
 Dilvan Moreira dilvan@usp.br
+
 Alexandre Delbem acbd@icmc.usp.br
+
 Rosana rtvb@icmc.usp.br
