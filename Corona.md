@@ -8,13 +8,14 @@ Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usad
 
 Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
 
-## Máscaras
-## Respiradores
+## Reúso de Máscaras N95
+## Compartilhamento de Respiradores
+## Construção de Respiradores
 ## Sistemas de Gestão
 
 Mais detalhes sobre cada um deles a seguir
 
-# MÁSCARAS
+# REÚSO DE MÁSCARAS N95
 ## Reciclando Máscaras N95 N100
 
 Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
@@ -72,7 +73,7 @@ https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518
 Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
 
 
-# RESPIRADORES
+# COMPARTILHAMENTO DE RESPIRADORES
 
 ## Repartição de um respirador para até 4 pessoas
 
@@ -134,9 +135,9 @@ Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa másc
 
 **[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
-## Construção de respiradores
+# CONSTRUÇÃO DE RESPIRADORES
 
-Alguns links para quem está interessaso na construção dos ventiladores:
+Alguns links para quem está interessado na construção dos ventiladores:
 
 * [Respirador eletromecânico simples](https://www.breath4lifeproject.com/), baseado em modelo da década de 50. Fácil de montar usando peças feitas com impressora 3D.
 
