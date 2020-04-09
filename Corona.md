@@ -1,7 +1,7 @@
 
 
 
-Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Virus.
+Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Vírus.
 
 Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
 
@@ -20,7 +20,7 @@ Mais detalhes sobre cada um deles a seguir
 
 Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
 
-Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratorias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
+Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratórias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
 
 Várias técnicas de descontaminação de máscaras N95 já foram testadas, incluindo autoclave, vapor gerado por calor ou microondas, luz Ultra Violeta, óxido de etileno, bleach, etc. (6–11). Todas essas técnicas têm vantagens e desvantagens. Calor e vapor podem derreter oe degradar as máscaras e requerem secagem da máscara depois do tratamento (10,12). Desinfetantes químicos requerem enxague e secagem, e podem deixar um odor desagradável ou resíduos que irritam a pele (12). Sistemas gasosos usando óxido de etileno ou peróxido de hidrogênio vaporizado requerem equipamentos especializados e controles de ventilação (11). Radiação Ultra Violeta degrada polímeros.
 
@@ -30,7 +30,7 @@ Abaixo, listamos métodos de esterilização usados no [artigo](https://academic
 
 ## Vapor gerado por microondas.
 
-Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microndas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
+Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microondas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
@@ -44,7 +44,7 @@ Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro d
 
 No artigo, foi usado:
 
-Uma lâmpada de 126cm (L) × 15,2cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
+Uma lâmpada de 126cm (L) × 15,2 cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
 
 [Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
 
@@ -52,7 +52,7 @@ Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras desc
 
 [Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
 
-**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e cancer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
+**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e câncer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
 
 
 Lembrem que, devido a natureza improvisada desse esterilizador, não é possível estabelecer com segurança o valor da radiação UVC atingindo as máscaras. Por isso, os valores de tempo de exposição são todos aproximados.
@@ -64,13 +64,13 @@ O que precisamos saber:
 
 **[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
 
-## Demanda da Vigilância epidemológica de São Carlos
+## Demanda da Vigilância epidemiológica de São Carlos
 Existe algum docente da USP ou UFSCAR que consegue fazer testes de penetração de bactérias/vírus, que é importante para máscara cirúrgica?
  
-Alguns docentes das UFSCar já estão realizando os testes de penetração de partículas, resistência a respiração e concentração de CO2. Ver com o representante da ciesp também se conseguimos alguém para certificar essas máscaras
-Dilvan recomendou esse artigo:
-https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518
-Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
+Alguns docentes das UFSCar já estão realizando os testes de penetração de partículas, resistência a respiração e concentração de CO2.
+* Ver com o representante da ciesp também se conseguimos alguém para certificar essas máscaras.
+* Dilvan recomendou [este artigo](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518)
+* Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
 
 
 # COMPARTILHAMENTO DE RESPIRADORES
@@ -81,13 +81,13 @@ Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar cond
 
 Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009).
 
-Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses connectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
+Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses conectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
 
 ## Tubos e conexões necessários
 
 Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE). Mas essas peças já estão em falta na Santa Casa.
 
-Por isso, qeremos reunir num guia com especificações e instruções para a manufatura ou criação usando 3D desses conectores.
+Por isso, queremos reunir num guia com especificações e instruções para a manufatura ou criação usando 3D desses conectores.
 
  Podemos construí-los ou monta-los com peças já disponíveis? Precisamos das medidas. O que precisamos saber:
 * Quais as dimensões desses conectores?
@@ -159,7 +159,7 @@ Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e par
 6. enfermeiros/médicos podem ter auxílio para triagem de pacientes que podem compartilhar respiradores; entre outras.
 
 ## Sub-notificação de casos de dengue
-Notificações de dengue e chikungunya caíram drasticamente em São Carlos. Pelo mapa construído a partir de dados georeferenciados coletados pela prefeitura, muitos casos de notificação de síndrome gripal vem de regiões onde já há casos de dengue confirmados. Não há no momento como fazer exame de Covid-19 (falta de testes), mas há como fazer exame de sangue para detectar Dengue. Com isso, pode-se tratar os pacientes com dengue ao invés de deixá-los em isolamento domiciliar com suspeita apenas de Covid-19.
+Notificações de dengue e chikungunya caíram drasticamente em São Carlos. Pelo mapa construído a partir de dados georreferenciados coletados pela prefeitura, muitos casos de notificação de síndrome gripal vem de regiões onde já há casos de dengue confirmados. Não há no momento como fazer exame de Covid-19 (falta de testes), mas há como fazer exame de sangue para detectar Dengue. Com isso, pode-se tratar os pacientes com dengue ao invés de deixá-los em isolamento domiciliar com suspeita apenas de Covid-19.
 
 ## Orientação aos pacientes sobre a doença
 
