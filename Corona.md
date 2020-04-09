@@ -138,6 +138,8 @@ Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa másc
 
 Alguns links para quem está interessaso na construção dos ventiladores:
 
+* [Respirador eletromecânico simples](https://www.breath4lifeproject.com/), baseado em modelo da década de 50. Fácil de montar usando peças feitas com impressora 3D.
+
 * O Reino Unido está colocando especificações para respiradores online:
   * Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
 
@@ -179,7 +181,7 @@ Possível solução: ter um meio de divulgação de fake news, de maneira organi
 
 ## Apoio a decisão de ocupação de leitos em UTI
 
-Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivencia de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
+Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivência de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
 
 **[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
 
