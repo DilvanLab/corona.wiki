@@ -186,6 +186,12 @@ Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve 
 
 **[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
 
+## Demandas da FAMEMA - Faculdade de Medicina de Marília
+* Disponibilização de ferramentas de Telemedicina (teleatendimento, telemonitoramento e teleorientação). Contato: Sueli Moreira Pirolo
+* Aplicativo para viabilização das Televisitas. Contato: Andre Vinicius Marcondes Natel Sales
+* Implementação de apoio de inteligência artificial no PEP, para decisão sobre ocupação dos leitos de UTI. Critérios como idade e número de doenças preexistentes poderiam apoiar os profissionais de saúde nessa decisão;
+* Revitalização da página do HCFAMEMA incluindo ferramentas de interação com a comunidade.
+
 # Doações para Santa Casa - São Carlos
 
 ## [#TodosPorSãoCarlos](https://www.vakinha.com.br/vaquinha/todosporsaocarlos-ajude-a-santa-casa)
