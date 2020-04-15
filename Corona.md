@@ -8,10 +8,10 @@ Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usad
 
 Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
 
-## Reúso de Máscaras N95
-## Compartilhamento de Respiradores
-## Construção de Respiradores
-## Sistemas de Gestão
+* Reúso de Máscaras N95
+* Compartilhamento de Respiradores Mecânicos
+* Construção de Respiradores Mecânicos
+* Sistemas de Gestão
 
 Mais detalhes sobre cada um deles a seguir
 
@@ -73,7 +73,7 @@ Alguns docentes das UFSCar já estão realizando os testes de penetração de pa
 * Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
 
 
-# COMPARTILHAMENTO DE RESPIRADORES
+# COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS
 
 ## Protocolo para repartição de um respirador
 
@@ -90,13 +90,22 @@ Estamos disponibilizando uma tradução do protocolo. De preferência, use a ver
 
 Envie perguntas sobre o protocolo à Chefe do Estado-Maior do Dr. Corwin, [Kerry S. DeWitt](https://www.gnyha.org/news/working-protocol-for-supporting-two-patients-with-a-single-ventilator/ked9039@nyp.org). Ela encaminhará suas perguntas aos especialistas apropriados do NewYork-Presbyterian Hospital. Ou para Jeremy R. Beitler, MD, Diretor de Pesquisa Clínica do MPH ([jrb2266@cumc.columbia.edu](jrb2266@cumc.columbia.edu)).
 
-## Vídeos
+## Vídeos e artigos
 
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
 
 Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009).
 
+[Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como dividir os tubos de um respirador usando Briggs T-tubes.
+
  
+[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: 
+
+Um circuito de ventilador de quatro membros foi criado usando componentes empregados em tratamento rotineiro de pacientes no SUNY Downstate Medical Center. Esse circuito foi semelhante ao descrito por [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009), mas a configuração diferiu um pouco conforme a figura (Figura 1). O circuito é composto por quatro circuitos padrão de ventiladores sem aquecimento com quatro filtros microbianos em cada membro expiratório. O fluxo inspiratório e expiratório foi dividido usando um único adaptador de aerossol 'T' e 2 adaptadores macho/fêmea 'T' (Hudson Respiratory Care Inc., Temecula, CA).
+
+
+Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo de [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009).
+
 
 ## Tubos e conexões necessários
 
@@ -118,23 +127,6 @@ O dispositivo:
 
 Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fonte gratuito e as especificações de impressão do dispositivo.
 
-## Administração dos pacientes
-
-[Este site](https://emcrit.org/pulmcrit/split-ventilators/) mostra como dividir os tubos de um respirador usando Briggs T-tubes.
-
-* Esses Briggs T-tube são facilmente encontrados?
-* Podemos usa-los como modelo?
-
-[Neste estudo](https://www.resuscitationjournal.com/article/S0300-9572(07)00582-5/fulltext), eles usaram: 
-
-Um circuito de ventilador de quatro membros foi criado usando componentes empregados em tratamento rotineiro de pacientes no SUNY Downstate Medical Center. Esse circuito foi semelhante ao descrito por [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009), mas a configuração diferiu um pouco conforme a figura (Figura 1). O circuito é composto por quatro circuitos padrão de ventiladores sem aquecimento com quatro filtros microbianos em cada membro expiratório. O fluxo inspiratório e expiratório foi dividido usando um único adaptador de aerossol 'T' e 2 adaptadores macho/fêmea 'T' (Hudson Respiratory Care Inc., Temecula, CA).
-
-* Esses adaptadores (single aerosol ‘T’ adaptor and 2 male/female ‘T’ adaptors ) são fáceis de encontrar num hospital? 
-
-Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.10.002) comenta o artigo de [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/abs/10.1197/j.aem.2006.05.009).
-
-
-Guia para médicos: [**[Gerenciando pacientes compartilhando ventiladores](https://docs.google.com/document/d/1HjTYcERv6EMiCytPlDp-Mt7uL7f1h9cf8z5xJUVAgvg/edit?usp=sharing)**]
 
 ## Protetor Facial para médicos
 
