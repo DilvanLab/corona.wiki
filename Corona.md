@@ -77,7 +77,7 @@ Alguns docentes das UFSCar já estão realizando os testes de penetração de pa
 
 ## Protocolo para repartição de um respirador
 
-O documento anexo, [Protocolo de Compartilhamento de Ventilador: Ventilação de Dois Pacientes com um Único Ventilador Mecânico para Uso durante Escassez Crítica de Ventilador](https://www.gnyha.org/wp-content/uploads/2020/03/Ventilator-Sharing-Protocol-Dual-Patient-Ventilation-with-a-Single-Mechanical-Ventilator-for-Use-during-Critical-Ventilator-Shortages.pdf), foi desenvolvido pelo Hospital NewYork-Presbyterian.
+O documento [Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single Mechanical Ventilator for Use during Critical Ventilator Shortages](https://www.gnyha.org/wp-content/uploads/2020/03/Ventilator-Sharing-Protocol-Dual-Patient-Ventilation-with-a-Single-Mechanical-Ventilator-for-Use-during-Critical-Ventilator-Shortages.pdf), foi desenvolvido pelo Hospital NewYork-Presbyterian. Ele é um guia de como dividir um respirador para 2 pacientes. Ele inclui instruções para modificar o equipamento de respiração, para escolher os pacientes para compartilharem o mesmo respirador, para iniciar, gerenciar e finalizar o processo de compartilhamento. 
 
 Citando as “Considerações administrativas e éticas” do protocolo:
 
@@ -85,10 +85,10 @@ Citando as “Considerações administrativas e éticas” do protocolo:
 
 Estamos disponibilizando uma tradução do protocolo. De preferência, use a versão original em inglês. Essa tradução ainda é um trabalho em andamento:
 
-[**[Protocolo de Compartilhamento de Respiradores](https://docs.google.com/document/d/1ma0x1UUvBj848mpuDigrOk56z55OsIYZBwz0_FdIBg4/edit?usp=sharing)**]
+[**[Protocolo de Compartilhamento de Respiradores](https://docs.google.com/document/d/1ma0x1UUvBj848mpuDigrOk56z55OsIYZBwz0_FdIBg4/edit?usp=sharing)**]. Se puder ajudar na tradução, entre em contato ([dilvan@usp.br](dilvan@usp.br)).
 
 
-Envie perguntas sobre o protocolo ao Chefe do Estado-Maior do Dr. Corwin, [Kerry S. DeWitt](https://www.gnyha.org/news/working-protocol-for-supporting-two-patients-with-a-single-ventilator/ked9039@nyp.org). Ela encaminhará suas perguntas aos especialistas apropriados do NewYork-Presbyterian Hospital. Ou para Jeremy R. Beitler, MD, Diretor de Pesquisa Clínica do MPH ([jrb2266@cumc.columbia.edu](jrb2266@cumc.columbia.edu)).
+Envie perguntas sobre o protocolo à Chefe do Estado-Maior do Dr. Corwin, [Kerry S. DeWitt](https://www.gnyha.org/news/working-protocol-for-supporting-two-patients-with-a-single-ventilator/ked9039@nyp.org). Ela encaminhará suas perguntas aos especialistas apropriados do NewYork-Presbyterian Hospital. Ou para Jeremy R. Beitler, MD, Diretor de Pesquisa Clínica do MPH ([jrb2266@cumc.columbia.edu](jrb2266@cumc.columbia.edu)).
 
 ## Vídeos
 
@@ -96,16 +96,12 @@ Envie perguntas sobre o protocolo ao Chefe do Estado-Maior do Dr. Corwin, [Kerry
 
 Uma equipe do HC-UNICAMP criou este [outro vídeo](https://youtu.be/Mo4BiKnE03E) mostrando um respirador funcionando com 2 modelos de pulmões diferentes. Eles usaram a informação do artigo [Neyman and Irvin](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem.2006.05.009).
 
-Mas os conectores usados pelas equipes desses videos, não são facilmente encontrados numa pandemia. Queremos criar um guia com todas as informações necessárias para se criar esses conectores numa fábrica ou impressora 3D. Esses conectores são só a primeira parte. Sabemos que a administração de 2 ou 4 pacientes no mesmo respirador precisa de ainda mais atenção, do que com um. Queremos criar um segundo guia para médicos de UTIs tratando desses pacientes. Ele deve incluir a adaptação do respirador. 
+ 
 
 ## Tubos e conexões necessários
 
 Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE).
 
-Por isso, queremos reunir num guia com especificações e instruções para a manufatura ou criação usando 3D desses conectores.
-
-
-[**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
 
 ## Adaptador VESper
 
