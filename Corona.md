@@ -75,7 +75,22 @@ Alguns docentes das UFSCar já estão realizando os testes de penetração de pa
 
 # COMPARTILHAMENTO DE RESPIRADORES
 
-## Repartição de um respirador para até 4 pessoas
+## Protocolo para repartição de um respirador
+
+O documento anexo, [Protocolo de Compartilhamento de Ventilador: Ventilação de Dois Pacientes com um Único Ventilador Mecânico para Uso durante Escassez Crítica de Ventilador](https://www.gnyha.org/wp-content/uploads/2020/03/Ventilator-Sharing-Protocol-Dual-Patient-Ventilation-with-a-Single-Mechanical-Ventilator-for-Use-during-Critical-Ventilator-Shortages.pdf), foi desenvolvido pelo Hospital NewYork-Presbyterian.
+
+Citando as “Considerações administrativas e éticas” do protocolo:
+
+“Éticamente, deve-se reconhecer que a ventilação para dois pacientes não é o padrão de atendimento habitual. No entanto, em situações de crise de massa, como a pandemia de COVID19, o número de pacientes potencialmente resgatáveis ​​pode exceder o número de ventiladores para apoiá-los. Com as medidas de segurança acima, acreditamos que essa abordagem oferece a melhor chance de salvar mais vidas. O uso da ventilação para dois pacientes deve ser interrompido assim que um suprimento suficiente de ventiladores estiver disponível. ”
+
+Estamos disponibilizando uma tradução do protocolo. De preferência, use a versão original em inglês. Essa tradução ainda é um trabalho em andamento:
+
+[**[Protocolo de Compartilhamento de Respiradores](https://docs.google.com/document/d/1ma0x1UUvBj848mpuDigrOk56z55OsIYZBwz0_FdIBg4/edit?usp=sharing)**]
+
+
+Envie perguntas sobre o protocolo ao Chefe do Estado-Maior do Dr. Corwin, [Kerry S. DeWitt](https://www.gnyha.org/news/working-protocol-for-supporting-two-patients-with-a-single-ventilator/ked9039@nyp.org). Ela encaminhará suas perguntas aos especialistas apropriados do NewYork-Presbyterian Hospital. Ou para Jeremy R. Beitler, MD, Diretor de Pesquisa Clínica do MPH ([jrb2266@cumc.columbia.edu](jrb2266@cumc.columbia.edu)).
+
+## Vídeos
 
 [Este vídeo](https://www.youtube.com/watch?v=uClq978oohY&feature=emb_title), mostra uma técnica para dividir um respirador para até 4 pessoas.
 
@@ -85,14 +100,10 @@ Mas os conectores usados pelas equipes desses videos, não são facilmente encon
 
 ## Tubos e conexões necessários
 
-Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE). Mas essas peças já estão em falta na Santa Casa.
+Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE).
 
 Por isso, queremos reunir num guia com especificações e instruções para a manufatura ou criação usando 3D desses conectores.
 
- Podemos construí-los ou monta-los com peças já disponíveis? Precisamos das medidas. O que precisamos saber:
-* Quais as dimensões desses conectores?
-* Qual material eles podem ser feitos?
-* Alguma empresa no Brasil já os manufatura?
 
 [**[Especificações dos divisores de tubos](https://docs.google.com/document/d/1UOhQL80rEUUanAGwvgdttfkizOiHf_kmsucCgXVkMDE/edit?usp=sharing)**]
 
