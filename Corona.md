@@ -114,9 +114,11 @@ Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits v
 
 ## Adaptador VESper
 
-Ao invés de tubos, é possível usar o [VESper™](https://www.prismahealth.org/vesper/). Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar. Ele é mais simples de usar e permite o encaixe de um filtro para prevenir contaminação de um paciente para outro. Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
+Ao invés de tubos, é possível usar o [VESper™](https://www.prismahealth.org/vesper/). Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar (é mais simples de montar). Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
 
-[Este vídeo](https://vimeo.com/400940222/f8236e0250), mostra a instalação do dispositivo. Produzido usando a tecnologia de impressão 3D, ele é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
+Ele usa o VESper Clinical Protocol, baseado no “Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single Mechanical Ventilator for Use during Critical Ventilator Shortages” desenvolvido pelo Hospital Presbiteriano de Nova York, mostrado acima. Esse protocolo (e mais informações sobre o dispositivo) está disponível com as [Instruções de uso do VESper](https://www.prismahealth.org/wp-content/uploads/2020/04/Vesper-IFU-including-HCP-and-Patient-Fact-Sheets-4-2-2020.pdf).
+
+[Vídeo 1](https://vimeo.com/400940222/f8236e0250) e [Vídeo 2](https://www.youtube.com/watch?v=XfrutgyZb_g) mostram a instalação do dispositivo. Produzido usando a tecnologia de impressão 3D, ele é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
 
 O dispositivo:
 * foi projetado para funcionar com conexões respiratórias padrão ISO;
