@@ -10,6 +10,7 @@ Os seguintes tópicos foram levantados quanto às demandas de médicos e profiss
 
 * Reúso de Máscaras N95
 * Compartilhamento de Respiradores Mecânicos
+* Alocação de Respiradores Mecânicos na UTI
 * Construção de Respiradores Mecânicos
 * Sistemas de Gestão
 
@@ -73,6 +74,12 @@ Alguns docentes das UFSCar já estão realizando os testes de penetração de pa
 * Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
 
 
+## Protetor Facial para médicos
+
+Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
+
+**[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
+
 # COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS
 
 ## Protocolo para repartição de um respirador
@@ -127,14 +134,29 @@ O dispositivo:
 * é forte e resistente a impactos; e
 * não afeta o atendimento de outros pacientes conectados à mesma máquina.
 
-Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fonte gratuito e as especificações de impressão do dispositivo.
+Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fontengratuito e as especificações de impressão do dispositivo.
 
+## Dicas para pacientes em Respiradores Mecânicos
 
-## Protetor Facial para médicos
+### Deitar pacientes de bruços
 
-Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
+Deitar pacientes de coronavírus com a barriga para baixo (de bruços) [ajuda na oxigenação de seu sangue](https://www.correiodopovo.com.br/not%C3%ADcias/geral/coronavirus/deitar-de-bru%C3%A7os-pode-ajudar-pacientes-cr%C3%ADticos-de-covid-19-1.412276). Existem [artigos médicos](https://www.nejm.org/doi/full/10.1056/NEJMoa1214103) explicando porque essa posição é melhor.
 
-**[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
+# Alocação de Respiradores Mecânicos na UTI
+
+## Apoio a decisão de ocupação de leitos em UTI
+
+Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivência de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
+
+**[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
+
+## Diretrizes para a Alocação de Ventiladores Mecânicos da cidade de Nova York
+
+O objetivo das [Diretrizes para a Alocação de Ventiladores Mecânicos](https://www.health.ny.gov/regulations/task_force/reports_publications/docs/ventilator_guidelines.pdf) da cidade de Nova York é fornecer uma análise ética, clínica e jurídica completa do desenvolvimento e implementação das Diretrizes no Estado de Nova York para a alocação de ventiladores mecânicos.
+
+Estas Diretrizes de Alocação de Ventiladores fornecem uma estrutura ética, clínica e legal
+que ajudará os profissionais e instalações de saúde e o público em geral na [alocação ética de
+ventiladores durante uma pandemia de gripe](https://www.nejm.org/doi/full/10.1056/NEJMp2005689).
 
 # CONSTRUÇÃO DE RESPIRADORES
 
@@ -181,11 +203,7 @@ Muitas notícias falsas sobre Covid-19 tem sido propagadas nas redes sociais. A 
 
 Possível solução: ter um meio de divulgação de fake news, de maneira organizada e de fácil  consulta pela população. Conscientizar as pessoas a não propagar nenhuma notícia antes de ter certeza da fonte.
 
-## Apoio a decisão de ocupação de leitos em UTI
 
-Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivência de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
-
-**[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
 
 ## Demandas da FAMEMA - Faculdade de Medicina de Marília
 * Disponibilização de ferramentas de Telemedicina (teleatendimento, telemonitoramento e teleorientação). Contato: Sueli Moreira Pirolo
