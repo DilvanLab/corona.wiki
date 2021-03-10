@@ -1,7 +1,7 @@
 
 
 
-Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate ao Corona Vírus.
+Estas são informações técnicas para engenheiros, médicos e profissionais da área para a disseminação de técnicas e equipamentos adaptados para o combate à Covid-19 (Corona Vírus).
 
 Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usadas **apenas** em situações de **emergência**, quando os métodos recomendados não podem ser usados.
 
@@ -80,7 +80,7 @@ Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa másc
 
 **[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
-# COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS
+# COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS (Covid-19)
 
 ## Protocolo para repartição de um respirador
 
@@ -88,7 +88,7 @@ O documento [Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single
 
 Citando as “Considerações administrativas e éticas” do protocolo:
 
-“Éticamente, deve-se reconhecer que a ventilação para dois pacientes não é o padrão de atendimento habitual. No entanto, em situações de crise de massa, como a pandemia de COVID19, o número de pacientes potencialmente resgatáveis ​​pode exceder o número de ventiladores para apoiá-los. Com as medidas de segurança acima, acreditamos que essa abordagem oferece a melhor chance de salvar mais vidas. O uso da ventilação para dois pacientes deve ser interrompido assim que um suprimento suficiente de ventiladores estiver disponível. ”
+“Éticamente, deve-se reconhecer que a ventilação para dois pacientes não é o padrão de atendimento habitual. No entanto, em situações de crise de massa, como a pandemia de COVID 19, o número de pacientes potencialmente resgatáveis ​​pode exceder o número de ventiladores para apoiá-los. Com as medidas de segurança acima, acreditamos que essa abordagem oferece a melhor chance de salvar mais vidas. O uso da ventilação para dois pacientes deve ser interrompido assim que um suprimento suficiente de ventiladores estiver disponível. ”
 
 Estamos disponibilizando uma tradução do protocolo. De preferência, use a versão original em inglês. Essa tradução ainda é um trabalho em andamento:
 
