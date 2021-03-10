@@ -58,7 +58,7 @@ Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits v
 
 ## Adaptador VESper
 
-Ao invés de tubos, é possível usar o [VESper™](https://www.prismahealth.org/vesper/). Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar (é mais simples de montar). Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
+Ao invés de tubos, é possível usar o [VESper™](https://www.multivu.com/players/English/8708651-prisma-health-vesper-ventilator-expansion-device-covid-19/). Página da [Prisma Health](https://www.prismahealth.org/vesper/) está fora do ar. Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar (é mais simples de montar). Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
 
 Ele usa o VESper Clinical Protocol, baseado no “Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single Mechanical Ventilator for Use during Critical Ventilator Shortages” desenvolvido pelo Hospital Presbiteriano de Nova York, mostrado acima. Esse protocolo (e mais informações sobre o dispositivo) está disponível com as [Instruções de uso do VESper](https://www.prismahealth.org/wp-content/uploads/2020/04/Vesper-IFU-including-HCP-and-Patient-Fact-Sheets-4-2-2020.pdf).
 
@@ -80,12 +80,6 @@ Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) 
 Deitar pacientes de coronavírus com a barriga para baixo (de bruços) [ajuda na oxigenação de seu sangue](https://www.correiodopovo.com.br/not%C3%ADcias/geral/coronavirus/deitar-de-bru%C3%A7os-pode-ajudar-pacientes-cr%C3%ADticos-de-covid-19-1.412276). Existem [artigos médicos](https://www.nejm.org/doi/full/10.1056/NEJMoa1214103) explicando porque essa posição é melhor.
 
 # Alocação de Respiradores Mecânicos na UTI
-
-## Apoio a decisão de ocupação de leitos em UTI
-
-Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivência de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
-
-**[[Apoio a Decisão sobre Ocupação de UTI](https://docs.google.com/document/d/1ygAjszXBfB_Me7cYCksCCoplhea4UJSG3eMlurT4QC8/edit?usp=sharing)]**
 
 ## Diretrizes para a Alocação de Ventiladores Mecânicos da cidade de Nova York
 
@@ -181,6 +175,10 @@ Existem diversos sistemas atualmente disponíveis nos hospitais (públicos e par
 4. O serviço de  epidemiologia e autoridades podem saber quantas  pessoas estão  internadas no momento, quantas passaram pelo teste, quantos testes estão aguardando resultados, quantos pacientes estão imunizados, quantos dias cada paciente está ficando  internado, quantos  foram a óbito, etc.; 
 5. autoridades podem saber se o número de leitos deve ser aumentado, ou se pacientes podem ser transferidos  para cidades vizinhas com maior capacidade; 
 6. enfermeiros/médicos podem ter auxílio para triagem de pacientes que podem compartilhar respiradores; entre outras.
+
+## Apoio a decisão de ocupação de leitos em UTI
+
+Um aplicativo de apoio a decisão sobre a ocupação de leitos de UTI. Ele deve estimar a probabilidade de sobrevivência de um paciente, se ele ocupar o leito da UTI. Ele também tem, como objetivos secundários, poder estimar o tempo que o paciente deve ocupar o leito da UTI e, para pacientes que não estão na UTI, a probabilidade desse paciente vir a precisar da UTI.
 
 ## Sub-notificação de casos de dengue
 Notificações de dengue e chikungunya caíram drasticamente em São Carlos. Pelo mapa construído a partir de dados georreferenciados coletados pela prefeitura, muitos casos de notificação de síndrome gripal vem de regiões onde já há casos de dengue confirmados. Não há no momento como fazer exame de Covid-19 (falta de testes), mas há como fazer exame de sangue para detectar Dengue. Com isso, pode-se tratar os pacientes com dengue ao invés de deixá-los em isolamento domiciliar com suspeita apenas de Covid-19.
