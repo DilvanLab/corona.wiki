@@ -80,7 +80,7 @@ Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa másc
 
 **[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
-# COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS (Covid-19)
+# COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS
 
 ## Protocolo para repartição de um respirador
 
