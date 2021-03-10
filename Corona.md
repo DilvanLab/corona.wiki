@@ -55,23 +55,13 @@ Essa [carta aos editores](https://onlinelibrary.wiley.com/doi/epdf/10.1197/j.aem
 
 Os tubos e conexões para fazer o compartilhamento podem ser adaptados de kits vendidos no [MercadoLivre](https://produto.mercadolivre.com.br/MLB-1322257160-circuito-para-ventiladorrespirador-universal-adulto-_JM) e através de [empresas especializadas](http://www.generalmed.com.br/loja/produto.php?loja=371454&IdProd=2560&parceiro=3060&gclid=CjwKCAjwguzzBRBiEiwAgU0FT6NKUzr1UbABxLUzah5KQnwCnS5RL1Bd_Mq6zrbiRgl8UD8j-fjPExoCXogQAvD_BwE).
 
+## Tubo Adaptador em Y (VESper™ - Não está disponível comercialmente)
 
-## Adaptador VESper
+Ao invés de tubos, é possível usar o [VESper™](https://www.multivu.com/players/English/8708651-prisma-health-vesper-ventilator-expansion-device-covid-19/). A página da empresa responsável, [Prisma Health](https://www.prismahealth.org/vesper/), pode estar fora do ar. Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar (é mais simples de montar). Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
 
-Ao invés de tubos, é possível usar o [VESper™](https://www.multivu.com/players/English/8708651-prisma-health-vesper-ventilator-expansion-device-covid-19/). Página da [Prisma Health](https://www.prismahealth.org/vesper/) está fora do ar. Ele é um cano em Y que encaixa em tubos de respiradores (padrão ISO) para dividir o fluxo de ar (é mais simples de montar). Ele permite que um único ventilador suporte até quatro pacientes durante períodos de escassez aguda de equipamentos, como a atual pandemia de COVID-19.
+Ele usa o VESper Clinical Protocol, baseado no “[Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single Mechanical Ventilator for Use during Critical Ventilator Shortages](https://www.gnyha.org/news/working-protocol-for-supporting-two-patients-with-a-single-ventilator/)” desenvolvido pelo Hospital Presbiteriano de Nova York, mostrado acima. Esse protocolo (e mais informações sobre o dispositivo) está disponível com as [Instruções de uso do VESper](https://www.prismahealth.org/wp-content/uploads/2020/04/Vesper-IFU-including-HCP-and-Patient-Fact-Sheets-4-2-2020.pdf).
 
-Ele usa o VESper Clinical Protocol, baseado no “Ventilator Sharing Protocol: Dual-Patient Ventilation with a Single Mechanical Ventilator for Use during Critical Ventilator Shortages” desenvolvido pelo Hospital Presbiteriano de Nova York, mostrado acima. Esse protocolo (e mais informações sobre o dispositivo) está disponível com as [Instruções de uso do VESper](https://www.prismahealth.org/wp-content/uploads/2020/04/Vesper-IFU-including-HCP-and-Patient-Fact-Sheets-4-2-2020.pdf).
-
-[Vídeo 1](https://vimeo.com/400940222/f8236e0250) e [Vídeo 2](https://www.youtube.com/watch?v=XfrutgyZb_g) mostram a instalação do dispositivo. Produzido usando a tecnologia de impressão 3D, ele é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo.
-
-O dispositivo:
-* foi projetado para funcionar com conexões respiratórias padrão ISO;
-* pode ser facilmente produzido;
-* permite a filtragem adequada de bactérias e vírus no tubo do ventilador;
-* é forte e resistente a impactos; e
-* não afeta o atendimento de outros pacientes conectados à mesma máquina.
-
-Os [hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fontengratuito e as especificações de impressão do dispositivo.
+[Vídeo 1](https://vimeo.com/400940222/f8236e0250) e [Vídeo 2](https://www.youtube.com/watch?v=XfrutgyZb_g) mostram a instalação do dispositivo. Produzido usando a tecnologia de impressão 3D, ele é desenvolvido com material já em uso para dispositivos médicos e produzido a um custo mínimo. [Hospitais podem se inscrever](https://www.prismahealth.org/vesper/#contact) para receber o código-fontengratuito e as especificações de impressão do dispositivo.
 
 ## Dicas para pacientes em Respiradores Mecânicos
 
