@@ -8,77 +8,14 @@ Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usad
 
 Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
 
-* Reúso de Máscaras N95
 * Compartilhamento de Respiradores Mecânicos
+* Reúso de Máscaras N95
 * Alocação de Respiradores Mecânicos na UTI
 * Construção de Respiradores Mecânicos
 * Sistemas de Gestão
 
 Mais detalhes sobre cada um deles a seguir
 
-# REÚSO DE MÁSCARAS N95
-## Reciclando Máscaras N95 N100
-
-Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
-
-Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratórias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
-
-Várias técnicas de descontaminação de máscaras N95 já foram testadas, incluindo autoclave, vapor gerado por calor ou microondas, luz Ultra Violeta, óxido de etileno, bleach, etc. (6–11). Todas essas técnicas têm vantagens e desvantagens. Calor e vapor podem derreter oe degradar as máscaras e requerem secagem da máscara depois do tratamento (10,12). Desinfetantes químicos requerem enxague e secagem, e podem deixar um odor desagradável ou resíduos que irritam a pele (12). Sistemas gasosos usando óxido de etileno ou peróxido de hidrogênio vaporizado requerem equipamentos especializados e controles de ventilação (11). Radiação Ultra Violeta degrada polímeros.
-
-Máscaras N95 não podem ser desinfetadas com álcoois, como isopropano, porque álcoois removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
-
-Abaixo, listamos métodos de esterilização usados no [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Todos 3 métodos são efetivos. Quando os máscaras foram examinadas por cultura viral (após a descontaminação), todos os três métodos de descontaminação foram eficazes, reduzindo a carga viral em >4 log mediana da dose infecciosa da cultura de tecidos.
-
-## Vapor gerado por microondas.
-
-Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microondas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
-
-[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
-
-## Calor úmido.
-
-Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro de água da torneira, colocado em um forno (ex: Thermo Fisher Scientific Inc., Marietta, OH, EUA) e aquecido a 65 ± 5 ° C por 3 h. Isso permite que o líquido atinja a temperatura desejada antes de qualquer descontaminação. Para cada máscara, o recipiente foi removido do forno e uma máscara contaminada por vírus foi colocada no rack. Para cada procedimento de descontaminação, o recipiente foi aberto e a máscara colocada no rack com a superfície convexa apontada para a camada de água. O recipiente foi então selado e devolvido ao forno para o tratamento de 20 minutos.
-
-[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
-
-## Desinfecção por Ultra Violeta (UVC)
-
-No artigo, foi usado:
-
-Uma lâmpada de 126cm (L) × 15,2 cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
-
-[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
-
-Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
-
-[Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
-
-**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e câncer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
-
-
-Lembrem que, devido a natureza improvisada desse esterilizador, não é possível estabelecer com segurança o valor da radiação UVC atingindo as máscaras. Por isso, os valores de tempo de exposição são todos aproximados.
-
-O que precisamos saber:
-* Qual potência de UVC é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
-* Qual a potência de UVC que as lâmpadas UVC, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UVC?
-* Para desinfetar o chão, qual a potência de UVC necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UVC pode refletir no chão e atingir essas pessoas)?
-
-**[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
-
-## Demanda da Vigilância epidemiológica de São Carlos
-Existe algum docente da USP ou UFSCAR que consegue fazer testes de penetração de bactérias/vírus, que é importante para máscara cirúrgica?
- 
-Alguns docentes das UFSCar já estão realizando os testes de penetração de partículas, resistência a respiração e concentração de CO2.
-* Ver com o representante da ciesp também se conseguimos alguém para certificar essas máscaras.
-* Dilvan recomendou [este artigo](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518)
-* Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
-
-
-## Protetor Facial para médicos
-
-Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
-
-**[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
 # COMPARTILHAMENTO DE RESPIRADORES MECÂNICOS
 
@@ -168,6 +105,70 @@ Alguns links para quem está interessado na construção dos ventiladores:
   * Rapidly manufactured ventilator [system specification](https://www.gov.uk/government/publications/coronavirus-covid-19-ventilator-supply-specification/rapidly-manufactured-ventilator-system-specification)
 
 * [Projeto aberto](https://www.facebook.com/groups/235476464265909/) de respiradores da UFRJ.
+
+# REÚSO DE MÁSCARAS N95
+## Reciclando Máscaras N95 N100
+
+Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
+
+Máscaras N95 e N100 são fundamentais para proteger profissionais da saúde tratando pacientes com doenças respiratórias infecciosas. Mas como são descartáveis, elas ficam em falta quando há uma epidemia e seu reuso se torna necessário.
+
+Várias técnicas de descontaminação de máscaras N95 já foram testadas, incluindo autoclave, vapor gerado por calor ou microondas, luz Ultra Violeta, óxido de etileno, bleach, etc. (6–11). Todas essas técnicas têm vantagens e desvantagens. Calor e vapor podem derreter oe degradar as máscaras e requerem secagem da máscara depois do tratamento (10,12). Desinfetantes químicos requerem enxague e secagem, e podem deixar um odor desagradável ou resíduos que irritam a pele (12). Sistemas gasosos usando óxido de etileno ou peróxido de hidrogênio vaporizado requerem equipamentos especializados e controles de ventilação (11). Radiação Ultra Violeta degrada polímeros.
+
+Máscaras N95 não podem ser desinfetadas com álcoois, como isopropano, porque álcoois removem a carga eletrostática do material de filtragem e degradam substancialmente sua capacidade de filtragem (13).
+
+Abaixo, listamos métodos de esterilização usados no [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Todos 3 métodos são efetivos. Quando os máscaras foram examinadas por cultura viral (após a descontaminação), todos os três métodos de descontaminação foram eficazes, reduzindo a carga viral em >4 log mediana da dose infecciosa da cultura de tecidos.
+
+## Vapor gerado por microondas.
+
+Este método usa um forno de microondas de 1250 W (2450 MHz) disponível comercialmente com uma placa de vidro rotativa. Para irradiar uma máscara por vez, as amostras são colocadas sobre uma caixa de plástica (resistente a microondas) cheia com 50 ml de água da torneira à temperatura ambiente. A parte superior da caixa foi perfurada com 96 orifícios (7 mm de diâmetro) distribuídos uniformemente por toda a superfície para permitir que o vapor  ventile através da máscara. A máscara contaminada pelo vírus é colocada com a superfície convexa apontada em direção à fonte de vapor e a máscara é então irradiada por 2 minutos em potência máxima.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+## Calor úmido.
+
+Um recipiente selável de 6 litros (19 x 19 x 17 cm) é preenchido com 1 litro de água da torneira, colocado em um forno (ex: Thermo Fisher Scientific Inc., Marietta, OH, EUA) e aquecido a 65 ± 5 ° C por 3 h. Isso permite que o líquido atinja a temperatura desejada antes de qualquer descontaminação. Para cada máscara, o recipiente foi removido do forno e uma máscara contaminada por vírus foi colocada no rack. Para cada procedimento de descontaminação, o recipiente foi aberto e a máscara colocada no rack com a superfície convexa apontada para a camada de água. O recipiente foi então selado e devolvido ao forno para o tratamento de 20 minutos.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+## Desinfecção por Ultra Violeta (UVC)
+
+No artigo, foi usado:
+
+Uma lâmpada de 126cm (L) × 15,2 cm (W) × 10,8 cm (H), bulbo duplo, 15-W UV-C (comprimento de onda de 254 nm) (Ultraviolet Products, Upland, CA, EUA) foi colocada em um gabinete de fluxo laminar Labgard classe II, tipo A2 (NuAire, Inc., Plymouth, MN, EUA) ajustado a uma altura de 25 cm acima da superfície de trabalho do gabinete. Medido por um radiômetro digital UVX (UVP Inc., Upland, CA, EUA), a irradiância do comprimento de onda da lâmpada UV-C variou entre 1,6 mW cm-2 e 2,2 mW cm-2. As máscaras contaminadas com vírus foram colocados dentro do gabinete, diretamente sob a lâmpada ultravioleta com o painel convexo voltado para o tratamento e expostos por um total de 15 minutos a uma dose de comprimento de onda de UV-C de 18 kJ m-2.
+
+[Retirado dos procedimentos experimentais do [artigo](https://academic.oup.com/annweh/article/56/1/92/166111). Você não pode melhorar esse texto? [Entre em contato](dilvan@usp.br)] 
+
+Com a pandemia, em Nebraska (EUA), médicos estão [esterilizando máscaras descartáveis](https://www.nytimes.com/2020/03/20/health/coronavirus-masks-reuse.html) (N95, N100 ou pff2, pff3) com ultra violeta (UV c) e fazendo reúso delas. [Nebraska Medicine](http://www.kmaland.com/news/nebraska-medicine-using-uv-light-to-disinfect-masks-for-reuse/article_ecd5c022-6c6b-11ea-8349-ffffe38edb37.html) coleta as máscaras usadas e coloca o nome de cada usuário nelas. As máscaras são levadas para uma sala do hospital que tem 2 torres de lâmpadas UV. As luzes são ligadas e desinfetam as máscaras.
+
+[Esterilizadores baseados em UVC](https://www.cureuv.com/collections/handheld-sterilizers/products/germawayuv-35-watt-handheld-uvc-surface-sterilizer) são uma excelente opção para desinfecção, mas não são muito comuns em hospitais brasileiros. Por isso, desenvolvemos um esterilizador UVC simples capaz de ser montado rapidamente com partes compradas no MercadoLivre. 
+
+**PERIGO**: UVC é um tipo de radiação Ultra Violeta muito perigosa! Ela pode causar queimaduras e câncer de pele. Preste atenção nas dicas de segurança do [vídeo das perguntas frequentes](https://www.youtube.com/watch?v=fxYcSLzX1QY&feature=emb_logo) sobre UVC da empresa [cureUV](https://www.cureuv.com/) (ela produz esterlizadores UV). 
+
+
+Lembrem que, devido a natureza improvisada desse esterilizador, não é possível estabelecer com segurança o valor da radiação UVC atingindo as máscaras. Por isso, os valores de tempo de exposição são todos aproximados.
+
+O que precisamos saber:
+* Qual potência de UVC é necessária para desinfetar uma máscara? E por quanto tempo se deve fazer essa desinfecção?
+* Qual a potência de UVC que as lâmpadas UVC, vendidas no Mercado Livre (geralmente usadas em aquários e lagos decorativos para matar algas e fungos na água), geram? Por exemplo, uma lâmpada de 15W gera qual potência de UVC?
+* Para desinfetar o chão, qual a potência de UVC necessária, quanto tempo deve durar a exposição e pessoas podem ficar no ambiente (ou a UVC pode refletir no chão e atingir essas pessoas)?
+
+**[[Guia de Construção de Esterilizador UVC](https://docs.google.com/document/d/1k3U5bS-bDMtc53nfdhJUxq-VB_62zLe5YphgxrjUwYk/edit?usp=sharing)]**
+
+## Demanda da Vigilância epidemiológica de São Carlos
+Existe algum docente da USP ou UFSCAR que consegue fazer testes de penetração de bactérias/vírus, que é importante para máscara cirúrgica?
+ 
+Alguns docentes das UFSCar já estão realizando os testes de penetração de partículas, resistência a respiração e concentração de CO2.
+* Ver com o representante da ciesp também se conseguimos alguém para certificar essas máscaras.
+* Dilvan recomendou [este artigo](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518)
+* Filippo mencionou que na engenharia química da UFSCAR já tem algo para ar condicionado  que pode ser viável adaptar para máscaras.
+
+
+## Protetor Facial para médicos
+
+Um Protetor Facial para médicos fácil de fazer de forma artezanalh. Essa máscara (tipo face shield) é de acetato com moldura de tyvek (tipo de tecido) e elástico.
+
+**[[Protetor Facial Artesanal](https://docs.google.com/document/d/1YH7Dwfa8U7a5Z4n7SaMZXv7W6sYMuNiXW_lqSAUWbzE/edit?usp=sharing)]**
 
 # SISTEMAS DE GESTÃO
 
