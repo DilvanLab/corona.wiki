@@ -9,6 +9,7 @@ Nenhuma das técnicas apresentadas aqui é realmente segura. Elas devem ser usad
 Os seguintes tópicos foram levantados quanto às demandas de médicos e profissionais da saúde:
 
 * Compartilhamento de Respiradores Mecânicos
+* Cabines de proteção (uso em enfermarias)
 * Reúso de Máscaras N95
 * Alocação de Respiradores Mecânicos na UTI
 * Construção de Respiradores Mecânicos
@@ -107,7 +108,7 @@ ao COVID-19 com mais segurança.
 [[Instruções de montagem](http://www.leopoldina.cefetmg.br/wp-content/uploads/sites/6/2020/05/manualCOmp-compactado.pdf).]
 
 # REÚSO DE MÁSCARAS N95
-## Reciclando Máscaras N95 N100
+## Reciclando Máscaras N95 N100 PFF2 PFF3
 
 Estamos usando informações de 3 artigos principais: [Artigo 1](https://www.tandfonline.com/doi/full/10.1080/15459624.2015.1018518), [Artigo 2](https://academic.oup.com/annweh/article/56/1/92/166111) e [Artigo 3](https://academic.oup.com/annweh/article/53/8/815/154763)
 
