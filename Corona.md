@@ -104,7 +104,7 @@ Essa estrutura viabiliza o monitoramento, alimentação, medicação do paciente
 médica, reduzindo drasticamente a chance de contágio e ajudando no controle e combate
 ao COVID-19 com mais segurança.
 
-[Instruções de montagem](http://www.leopoldina.cefetmg.br/wp-content/uploads/sites/6/2020/05/manualCOmp-compactado.pdf).
+[[Instruções de montagem](http://www.leopoldina.cefetmg.br/wp-content/uploads/sites/6/2020/05/manualCOmp-compactado.pdf).]
 
 # REÚSO DE MÁSCARAS N95
 ## Reciclando Máscaras N95 N100
