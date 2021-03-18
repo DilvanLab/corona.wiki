@@ -90,6 +90,22 @@ Alguns links para quem está interessado na construção dos ventiladores:
 
 * [Projeto aberto](https://www.facebook.com/groups/235476464265909/) de respiradores da UFRJ.
 
+# CABINES DE PROTEÇÃO #
+
+Estrutura protetora, que atua como barreira de proteção para o corpo médico. Consiste em uma armação leve e resistente
+formada por canos de PVC, tornando a estrutura leve, podendo ser movimentada e retirada
+por qualquer pessoa, facilitando seu manuseio e higienização. A cabine é revestida por uma
+película de vinil transparente que dá visibilidade ao paciente e auxilia na contenção do contágio,
+conta com aberturas em zíper para oferecer janelas de contato entre paciente e corpo
+médico. Munida de um exaustor que filtra o ar que sai e um par de
+alças que aumentam consideravelmente a mobilidade da peça.
+
+Essa estrutura viabiliza o monitoramento, alimentação, medicação do paciente sem o contato direto da equipe
+médica, reduzindo drasticamente a chance de contágio e ajudando no controle e combate
+ao COVID-19 com mais segurança.
+
+[Instruções de montagem](http://www.leopoldina.cefetmg.br/wp-content/uploads/sites/6/2020/05/manualCOmp-compactado.pdf).
+
 # REÚSO DE MÁSCARAS N95
 ## Reciclando Máscaras N95 N100
 
